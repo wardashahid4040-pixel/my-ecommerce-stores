@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    /* Background color halka grey (off-white) rakha hai taaki product cards "pop" karein */
+    @apply bg-[#f8fafc] text-gray-900 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  /* Product Card ka hover effect aur clean look */
+  .product-card {
+    @apply bg-white border border-gray-100 rounded-2xl p-4 
+           transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+
+  /* Custom scrollbar jo professional websites mein hoti hai */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full hover:bg-gray-400 transition-colors;
+  }
+}
+
+/* Global transitions for smooth experience */
+* {
+  @apply transition-colors duration-200;
+}
